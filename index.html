@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores del Mundo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .promo-banner {
+            background-color: #ff6b6b;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { background-color: #ff6b6b; }
+            50% { background-color: #ff8e8e; }
+            100% { background-color: #ff6b6b; }
+        }
+        
+        .card {
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+        }
+        
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .price-tag {
+            font-weight: bold;
+            color: #28a745;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="promo-banner">
+        ¡Hoy especial! 2x1 en todos los postres - Abierto hasta las 23:00
+    </div>
+    
+    <header class="bg-dark text-white p-3">
+        <h1 class="text-center">Sabores del Mundo</h1>
+    </header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#">Menú</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Promociones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Reservas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container mt-4">
+        <h2 class="text-center mb-4">Nuestro Menú</h2>
+        
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Ensalada César">
+                    <div class="card-body">
+                        <h5 class="card-title">Ensalada César</h5>
+                        <p class="card-text">Fresca ensalada con pollo a la parrilla, croutones y nuestra salsa César especial.</p>
+                        <p class="price-tag">$12.99</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Pasta Carbonara">
+                    <div class="card-body">
+                        <h5 class="card-title">Pasta Carbonara</h5>
+                        <p class="card-text">Clásica pasta italiana con salsa cremosa de huevo, queso parmesano y panceta.</p>
+                        <p class="price-tag">$15.50</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Pizza Margherita">
+                    <div class="card-body">
+                        <h5 class="card-title">Pizza Margherita</h5>
+                        <p class="card-text">Pizza tradicional con salsa de tomate, mozzarella fresca y albahaca.</p>
+                        <p class="price-tag">$14.25</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Sushi Variado">
+                    <div class="card-body">
+                        <h5 class="card-title">Sushi Variado</h5>
+                        <p class="card-text">Selección de 12 piezas de sushi: nigiri, maki y sashimi.</p>
+                        <p class="price-tag">$18.75</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Hamburguesa Gourmet">
+                    <div class="card-body">
+                        <h5 class="card-title">Hamburguesa Gourmet</h5>
+                        <p class="card-text">Carne 100% res, queso cheddar, tocino, lechuga, tomate y salsa especial.</p>
+                        <p class="price-tag">$13.99</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1561620626-67efd0e4c1b7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Tiramisú">
+                    <div class="card-body">
+                        <h5 class="card-title">Tiramisú</h5>
+                        <p class="card-text">Postre italiano clásico con capas de bizcocho empapado en café y crema de mascarpone.</p>
+                        <p class="price-tag">$8.50</p>
+                        <span class="badge bg-danger">Promoción 2x1</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>  
+    <footer class="bg-dark text-white text-center p-3 mt-4">
+        <p>© 2023 Sabores del Mundo - Todos los derechos reservados</p>
+        <p>Horario: Lunes a Domingo 12:00 - 23:00</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
